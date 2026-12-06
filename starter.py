@@ -17,8 +17,9 @@ def play_room():
         print("1. Check the door")
         print("2. Look under the table")
         print("3. Look at the window")
+        print("4. Check your inventory")
 
-        choice = input("Choose 1, 2, or 3: ")
+        choice = input("Choose 1, 2, 3 or 4 : ")
 
         if choice == "1":
             if has_key:
@@ -44,10 +45,20 @@ def play_room():
             print()
             print("The window is too high to reach.")
 
+        elif choice == "4":
+            print()
+            if has_key:
+                print("Your inventory:")
+                print("- Small Key")
+            else:
+                print("Your inventory is empty.")
+
         else:
             print()
             print("Game over!")
             return
+
+    
 
 
 def main():
@@ -56,3 +67,5 @@ def main():
 
 
 main()
+
+print("you're winner! 😁")
