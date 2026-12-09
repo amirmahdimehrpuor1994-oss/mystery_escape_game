@@ -118,6 +118,7 @@ def play_room_1(inventory, score, hints_remaining):
             else:
                 print("The drawer is empty.")
 
+
         elif choice == "6":
             if "Flashlight" not in inventory:
                 print("You found a flashlight!")
