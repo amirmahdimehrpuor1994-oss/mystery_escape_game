@@ -1,12 +1,29 @@
-# Mystery Escape Game
+# 🎮🕵🏻‍♂️ Mystery Escape Game
 
-A simple text-based adventure game. You wake up in a locked room and must find a way to escape by choosing options in the terminal.
+## 📝 Description
 
-## Requirements
+Mystery Escape Game is a text-based adventure game developed with Python.😨
 
-- Python 3 installed on your computer
+You wake up inside a locked room and must explore your surroundings, find a hidden key, and unlock the door to escape.😱
 
-To check if Python is installed, open a terminal and run:
+Your goal is simple: find the key and escape! 🔐
+
+## ✨ Features
+
+- 🔑 Find a hidden small key under the table.
+- 🚪 Unlock the locked door using the key.
+- 🎒 Check your inventory to see collected items.
+- 🪟 Investigate the window.
+- 🔄 Explore the room through interactive choices.
+- 💻 Play directly in the terminal.
+- 🐍 Developed using Python 3.
+
+## ⚙️ Requirements
+
+- 🐍 Python 3 installed on your computer.
+- 💻 A terminal or code editor such as Visual Studio Code.
+
+To check if Python is installed, run:
 
 ```bash
 python --version
@@ -18,48 +35,54 @@ If that does not work, try:
 python3 --version
 ```
 
-If Python is not installed, download it from https://www.python.org
+If Python is not installed, download it from [python.org](https://www.python.org).
 
-## How to Run
+## 🚀 How to Run
 
-1. Open the project folder `mystery_escape_game` in VS Code.
+1. 📂 Download or clone the project from GitHub.
+2. 💻 Open the `mystery_escape_game` folder in Visual Studio Code.
+3. 🖥️ Open a terminal using **Terminal → New Terminal**.
+4. 📁 Make sure you are inside the project folder. Run:
 
-2. Open a terminal in VS Code: **Terminal → New Terminal**.
+   ```bash
+   dir
+   ```
 
-3. Make sure you are inside the project folder. Run:
+   On macOS/Linux, run:
 
-```bash
-dir
-```
+   ```bash
+   ls
+   ```
 
-or on macOS/Linux:
+5. 🔍 Find the main Python file (for example, `main.py`).
+6. ▶️ Run the game:
 
-```bash
-ls
-```
+   **Windows:**
+   ```bash
+   python main.py
+   ```
 
-You should see your Python game file (for example `main.py`).
+   If necessary:
+   ```bash
+   py main.py
+   ```
 
-4. Run the game:
+   **macOS/Linux:**
+   ```bash
+   python3 main.py
+   ```
 
-```bash
-python main.py
-```
+7. 🎯 Follow the instructions displayed in the terminal. Enter the number of your chosen option.
+8. 🛑 To stop the game, press `Ctrl + C`.
 
-If `python` does not work on Windows, try:
+**📌 Note:** This project uses Python. npm and Node.js are not required.
 
-```bash
-py main.py
-```
+## 📸 Screenshots
 
-On macOS/Linux, try:
+A real screenshot of the game running in the terminal:
 
-```bash
-python3 main.py
-```
+![Mystery Escape Game Screenshot](picture.png)
 
-5. The game starts in the terminal. Type `1`, `2`, or `3` to choose an option.
+## 👥 Contributors
 
-6. To stop the game, press `Ctrl + C`.
-
-##### Note: This project uses Python. Do not use `npm` or Node.js for this game.
+- 👨‍💻 **Amirmahdi Mehrpour** — Developer
